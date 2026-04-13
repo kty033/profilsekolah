@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website MAKN Ende</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  padding: 10px;
+}
+
+/* Judul */
+.judul {
+  position: relative;
+  display: inline-block;
+  color: #198754;
+}
+.judul::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #198754;
+  display: block;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+/* Footer */
+.footer {
+  background: linear-gradient(to right, #0f5132, #198754);
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Card hover */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#">MAKN Ende</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#akademik">Akademik</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<br><br><br>
+
+<!-- BERANDA -->
+<section id="beranda" class="py-5 text-center bg-light">
+  <div class="container">
+    <h2>Selamat Datang di MAKN Ende</h2>
+    <img src="img/images.jpg" class="img-fluid w-100"  style="height:400px; object-fit:cover;">
+  </div>
+</section>
+
+<!-- PROFIL -->
+<section id="profil" class="py-5">
+  <div class="container">
+    <h3 class="judul mb-4">Profil Sekolah</h3>
+
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="img/images.jpg" class="img-fluid rounded shadow">
+      </div>
+      <div class="col-md-6">
+        <h4>MAKN Ende</h4>
+        <p>Sekolah berbasis Islam yang berkomitmen mencetak generasi berakhlak dan berprestasi.</p>
+        <p>Dilengkapi tenaga pengajar profesional dan fasilitas lengkap.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AKADEMIK -->
+<section id="akademik" class="py-5 bg-light">
+  <div class="container">
+    <h3 class="judul mb-4">Akademik</h3>
+
+    <div class="row g-4 text-center">
+
+      <!-- Kurikulum -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="img/kofai-600x450.jpg" 
+               class="card-img-top" 
+               style="height:200px; object-fit:cover;">
+          
+          <div class="card-body">
+            <h5>MAKN Ende Runner UP 3 dalam Ajang Duta Budaya Kabupaten Ende</h5>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- Ekstrakurikuler -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="img/IMG-20251129-WA0170-600x450.jpg" 
+               class="card-img-top" 
+               style="height:200px; object-fit:cover;">
+          
+          <div class="card-body">
+            <h5>Ekstrakurikuler</h5>
+            <p>Pramuka,</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prestasi -->
+      <div class="col-md-4">
+        <div class="card shadow h-100">
+          <img src="img/532271.jpg" 
+               class="card-img-top" 
+               style="height:200px; object-fit:cover;">
+          
+          <div class="card-body">
+            <h5>MAKN Ende Raih Juara II Lomba Debat Ilmiah Tingkat Kabupaten Ende</h5>
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="py-5">
+  <div class="container">
+    <h3 class="judul mb-4">Galeri</h3>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img src="img/juara-4.jpg" class="img-fluid rounded">
+      </div>
+      <div class="col-md-4">
+        <img src="img/kirana.jpg" class="img-fluid rounded">
+      </div>
+      <div class="col-md-4">
+        <img src="img/finalis.jpg" class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak" class="py-5 bg-light text-center">
+  <div class="container">
+    <h3 class="judul mb-4">Kontak</h3>
+    <p>Alamat: Ende, NTT</p>
+    <p>Email: info@makn.sch.id</p>
+    <p>Telp: 0812-3456-7890</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+   2026 MAKN Ende - Semua Hak Cipta Dilindungi.
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
